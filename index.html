@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> My Weather Tracker </title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.maptiler.com/maptiler-sdk-js/latest/maptiler-sdk.css" rel="stylesheet" />
+    <script src="https://cdn.maptiler.com/maptiler-sdk-js/latest/maptiler-sdk.umd.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            About this Tracker
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Delhi</a></li>
+            <li><a class="dropdown-item" href="#">Gurugram</a></li>
+            <li><a class="dropdown-item" href="#">Jaipur</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true"> User Guide </a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<div class = "container">
+    <div class="container py-5">
+    <h2 class="text-center mb-5"> Weather Tracker App </h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        <!-- Basic Plan -->
+        <div class="col">
+            <div class="card pricing-card h-100">
+                <div class="card-header pricing-header basic-header p-4">
+                    <h3 class="card-title text-center mb-0">Temperature</h3>
+                </div>
+                <div class="card-body p-4">
+                    <h2 class="card-title text-center mb-4">Temperature is</h2>
+                    <ul class="feature-list text-center mb-4">
+                        <li>1 User</li>
+                    </ul>
+                    <div class="text-center">
+                        <a href="#" class="btn btn-outline-primary btn-custom">Choose Plan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="col">
+            <div class="card pricing-card h-100">
+                <div class="card-header pricing-header pro-header p-4">
+                    <h3 class="card-title text-center mb-0">Humidity</h3>
+                </div>
+                <div class="card-body p-4">
+                    <h2 class="card-title text-center mb-4">Humidity is</h2>
+                    <ul class="feature-list text-center mb-4">
+                        <li>5 Users</li>
+                    </ul>
+                    <div class="text-center">
+                        <a href="#" class="btn btn-primary btn-custom">Choose Plan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="col">
+            <div class="card pricing-card h-100">
+                <div class="card-header pricing-header enterprise-header p-4">
+                    <h3 class="card-title text-center mb-0"> Wind speed </h3>
+                </div>
+                <div class="card-body p-4">
+                    <h2 class="card-title text-center mb-4"> Wind speed is</h2>
+                    <ul class="feature-list text-center mb-4">
+                        <li>Unlimited Projects</li>
+                    </ul>
+                    <div class="text-center">
+                        <a href="#" class="btn btn-success btn-custom">Choose Plan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src = "script.js"></script>
+  </body>
+</html>
